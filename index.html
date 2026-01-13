@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Nasri Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Al Nasri Store</h1>
+  <p>Shoes • Electronics • Perfumes</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <h2>Welcome to Al Nasri Store</h2>
+  <p>Quality products you can trust</p>
+</section>
+
+<section id="products">
+  <h2>Our Products</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="images/shoes.jpg" alt="Shoes">
+      <h3>Shoes</h3>
+      <p>$20</p>
+      <button onclick="addToCart('Shoes - $35')">Add to Order</button>
+    </div>
+
+    <div class="card">
+      <img src="images/electronics.jpg" alt="Electronics">
+      <h3>Electronics</h3>
+      <p>$120</p>
+      <button onclick="addToCart('Electronics - $120')">Add to Order</button>
+    </div>
+
+    <div class="card">
+      <img src="images/perfume.jpg" alt="Perfume">
+      <h3>Perfume</h3>
+      <p>$25</p>
+      <button onclick="addToCart('Perfume - $25')">Add to Order</button>
+      
+    </div>
+  </div>
+
+  <div class="cart">
+    <h3>📝 Your Order</h3>
+    <ul id="cartItems"></ul>
+    <button onclick="sendOrder()">Send Order via WhatsApp</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Al Nasri Store offers stylish shoes, reliable electronics,
+    and premium perfumes at fair prices.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Somaliland</p>
+  <p>📞 +252633626649</p>
+</section>
+
+<footer>
+  <p>Ebirr 0989433817</p>
+</footer>
+
+<a href="https://wa.me/252633626649" class="whatsapp" target="_blank">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
